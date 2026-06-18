@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Proyecto Aula</title>
+<style>
+body{margin:0;font-family:Times New Roman;background:#e8e8e8;}
+header{background:blue;color:white;text-align:center;font-size:40px;font-weight:bold;padding:15px;}
+.contenedor{display:flex;}
+.menu{width:220px;background:#d4c1c8;min-height:100vh;}
+.menu a{display:block;padding:12px;color:#000080;text-decoration:none;}
+.menu a:hover{background:white;}
+.principal{flex:1;padding:10px;}
+.seccion{display:none;background:#8fd0ff;padding:20px;min-height:700px;}
+</style>
+<script>
+function mostrar(id){
+var s=document.getElementsByClassName("seccion");
+for(var i=0;i<s.length;i++){s[i].style.display="none";}
+document.getElementById(id).style.display="block";
+}
+</script>
+</head>
+<body onload="mostrar('inicio')">
+
+<header>Proyecto Aula</header>
+
+<div class="contenedor">
+
+<div class="menu">
+<a href="Historia y caracteristicas del mahahual.html" onclick="mostrar('problema')">Historia y caracteristicas del mahuahual</a>
+<a href="El problema del sargazo.html" onclick="mostrar('justificacion')">El problema del sargazo</a>
+<a href="daños a los arrecifes.html" onclick="mostrar('marco')">Daños a los arrecifes</a>
+<a href="impacto social y enocomico.html" onclick="mostrar('marco')">impacto social y enocomico</a>
+<a href="Soluciones y futuro de mahahual.html" onclick="mostrar('conclusion')">Soluciones y futuro de mahahual</a>
+</div>
+
+<div class="principal">
+<img src="ipn.jpeg" witdh="200" height="300" Alt=ipn ALIGN="CENTER">
+<img src="cecyt.jpeg" WITDG="200" HEIGHT="300" ALT=CECyT ALIGN="RIGHT">
+<font face="BOOKMAN OLD STYLES" SIZE="7"><P align="center"><b>Centro de Estudios Cient&igrave;ficos y Tecnol&ograve;gicos No.4 "L&agrave;zaro C&agrave;rdenas</b></p></font>
+
+<MARQUEE DIRECTION="LEFT" BEHAVIOR="ALTERNATE" BGCOLOR=#98E692><H1><center><FONT SIZE="10">Mahahual:Entre la belleza natural y los desafios ambientales</FONT></center></h1></Marquee>
+
+<font size="5" face="BOOKMAN OLD STYLES"><UL TYPE="CIRCLE">
+<LI>Barcenas Mendez Braulio Martin</li>
+<li>Garcia Martinez Yareli</li>
+<li>Hernandez Cortez Raul</li>
+<li>Hernandez Gutierrez Yaretzi</li>
+<li>Martinez Lagos Leonardo Daniel</li>
+</font>
+<br><br>
+<p align="center"><FONT SIZE="5" FACE="BOOKMAN OLD STYLES">2IM18</P>
+<BR>
+<P align="right">10-Junio-2026</p>
+</div>
+
+</body>
+</html>
